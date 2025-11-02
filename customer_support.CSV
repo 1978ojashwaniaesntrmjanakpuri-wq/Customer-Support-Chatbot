@@ -1,0 +1,97 @@
+Intent,Query,Response
+Order Status,Where is my order #12345?,Your order #12345 is out for delivery and will arrive soon.
+Order Status,Has my order been shipped?,Yes, your order has been shipped. You can track it using the tracking link on your profile.
+Order Status,When will my order arrive?,Most orders arrive within 3–5 business days after shipping.
+Order Status,How do I track my package?,Go to "My Orders" and click "Track Package" to view the current status.
+Order Status,Why is my order delayed?,Delays may occur due to logistics or weather issues. Please check your order details for updates.
+Order Status,Can I change my delivery address?,Address changes are allowed before shipment. Contact support if your order has not yet shipped.
+Order Status,My order shows delivered but I didn’t receive it.,Please verify with family or neighbors; if still missing, contact our delivery helpline.
+Order Status,My tracking link isn’t updating.,Tracking info updates within 24 hours after dispatch. Please check again later.
+Order Status,Can I schedule delivery for a specific date?,Yes, you can choose a preferred delivery date during checkout.
+Order Status,The courier called but didn’t deliver.,We’re sorry! Please raise a “Delivery Issue” ticket and our team will arrange redelivery.
+Return Policy,How can I return a product?,You can initiate a return from “My Orders” within 15 days of delivery.
+Return Policy,What is your return policy?,Products can be returned within 15 days if they are unused and in original condition.
+Return Policy,Is there a pickup service for returns?,Yes, a courier partner will collect the product from your address once the return is approved.
+Return Policy,How long does a refund take?,Refunds are processed within 5–7 business days after the returned item is received.
+Return Policy,Can I exchange an item?,Yes, exchanges are available for size or color issues within 15 days of delivery.
+Return Policy,I received a damaged item. What should I do?,We’re sorry! Please raise a “Return Request” with photos of the damaged product for quick replacement.
+Return Policy,Can I cancel my return request?,Yes, you can cancel a return request within 24 hours of submission.
+Return Policy,Do you charge for return shipping?,No, return shipping is free for eligible items.
+Return Policy,Can I return sale items?,Sale items can only be exchanged, not refunded, unless they are defective.
+Return Policy,How do I get my refund?,Refunds are automatically credited to your original payment method after verification.
+Cancellation,How can I cancel my order?,You can cancel your order from “My Orders” before it is shipped.
+Cancellation,Can I cancel after shipping?,Orders cannot be canceled once shipped, but you can refuse delivery or request a return later.
+Cancellation,Do I get a full refund on cancellation?,Yes, full refunds are issued for orders canceled before dispatch.
+Cancellation,How long will my refund take after cancellation?,Refunds are processed within 3–5 business days after cancellation confirmation.
+Cancellation,Will I be charged for canceling an order?,No, there are no cancellation fees for unshipped orders.
+Cancellation,I canceled by mistake. Can I reinstate it?,Unfortunately, once canceled an order cannot be reinstated; please place a new order.
+Payment,What payment methods are accepted?,We accept credit/debit cards, UPI, Net Banking, and Cash on Delivery.
+Payment,Is Cash on Delivery available?,Yes, Cash on Delivery is available for selected locations and order amounts below ₹10 000.
+Payment,My payment failed but money was deducted.,If payment was deducted, it will be refunded within 5–7 days automatically.
+Payment,How can I download my invoice?,Invoices are available under “My Orders” → “View Invoice.”
+Payment,Can I use two payment methods for one order?,Currently we support only one payment method per order.
+Payment,Is EMI available?,Yes, EMI is available for orders above ₹5 000 on selected credit cards.
+Payment,Do you offer student discounts?,Yes, student discounts up to 10 % are available through our student program.
+Payment,How do I apply a coupon code?,Enter your coupon code on the checkout page before payment.
+Payment,Why is my coupon not working?,Coupons may have expired or reached their usage limit. Please check terms and conditions.
+Payment,Can I change payment method after ordering?,Payment method cannot be changed once the order is placed.
+Delivery,Do you provide free delivery?,Yes, free delivery is available on orders above ₹499.
+Delivery,What are the delivery charges?,A small delivery fee of ₹49 applies for orders below ₹499.
+Delivery,Can I choose express delivery?,Yes, express delivery is available at checkout for selected pin codes.
+Delivery,How long does standard delivery take?,Standard delivery takes 3–5 business days after shipping.
+Delivery,Do you deliver on weekends?,Deliveries are available on Saturdays but not on national holidays.
+Delivery,Can I change delivery address after ordering?,You can edit your address only before shipment.
+Delivery,Do you deliver to rural areas?,Yes, we deliver across India, including most rural regions.
+Delivery,Can I request contactless delivery?,Yes, you can choose contactless delivery during checkout.
+Delivery,Will I get a call before delivery?,Usually, the courier contacts you before delivery.
+Delivery,What happens if I miss delivery?,The courier will retry twice before returning the package to our warehouse.
+Product Info,Is this phone 5G compatible?,Yes, this phone supports 5G connectivity.
+Product Info,Does this laptop have SSD storage?,Yes, it includes a 512 GB SSD for faster performance.
+Product Info,Is this TV a smart TV?,Yes, it’s a Smart TV with built-in Wi-Fi and streaming apps.
+Product Info,What is the warranty on this product?,All electronics come with a 1-year manufacturer warranty.
+Product Info,Can I extend my warranty?,Extended warranties can be purchased during checkout.
+Product Info,Does this phone support fast charging?,Yes, it supports 65 W fast charging.
+Product Info,What are the dimensions of this product?,Product dimensions are listed under the “Specifications” section on the product page.
+Product Info,Is the color shown online accurate?,We try to match colors accurately, but slight variations may occur due to lighting and screen settings.
+Product Info,Are the clothes true to size?,Yes, but we recommend checking the size chart for perfect fit.
+Product Info,Is the perfume long-lasting?,Yes, it lasts 6–8 hours depending on skin type and usage.
+Account,How can I reset my password?,Use the “Forgot Password” option on the login page to reset it.
+Account,How do I change my email address?,Go to “My Profile” → “Edit Profile” to update your email.
+Account,Can I delete my account?,Yes, you can request account deletion through customer support.
+Account,How do I update my address?,You can add or edit addresses in the “Address Book” section.
+Account,How can I view my order history?,All your orders are visible in the “My Orders” section.
+Account,Why can’t I log in to my account?,Please check your credentials or reset your password using “Forgot Password.”
+Account,How do I subscribe to newsletters?,You can subscribe from the homepage or your profile settings.
+Account,Can I change my phone number?,Yes, phone number can be updated from profile settings.
+Account,How do I manage notifications?,Notification preferences can be managed under “Settings.”
+Account,Is my data secure?,Yes, we follow strict privacy policies and encryption standards.
+Refund,How do I request a refund?,Refunds are automatically processed once your return is approved.
+Refund,Can I get a refund to a different account?,Refunds are sent only to the original payment method.
+Refund,How long does it take to get a refund?,Refunds take 5–7 business days after product inspection.
+Refund,What if I don’t receive my refund?,Please contact support with your order ID; we’ll investigate immediately.
+Refund,Do you refund delivery charges?,Delivery charges are refunded if the return is due to our error or damaged product.
+Refund,Can I get store credit instead of refund?,Yes, store credit is available as an alternative refund option.
+Refund,What if my refund is incorrect?,Report the issue to support; our finance team will verify and adjust the refund.
+Refund,Is refund available for gift cards?,Gift cards are non-refundable but can be used until the expiry date.
+Refund,Can I check my refund status?,Yes, visit “My Wallet” → “Refund Status” in your account.
+Refund,Will I get confirmation once refunded?,Yes, you’ll receive an email once the refund is processed.
+Technical,The app is not loading.,Please clear cache and update to the latest version of the app.
+Technical,Website shows an error on checkout.,Try clearing browser cookies or use a different browser.
+Technical,Images are not loading properly.,Please refresh the page or check your internet connection.
+Technical,Payment page keeps crashing.,Close all tabs and try again; ensure a stable internet connection.
+Technical,I can’t add items to my cart.,Try logging out and back in or use a different browser.
+Technical,Why is my coupon not applying?,Coupons may have expired or are not valid for your selected items.
+Technical,The site is too slow.,We’re improving performance — please try again shortly.
+Technical,Can’t proceed to payment.,Ensure all mandatory fields are filled and try again.
+Technical,Error while signing up.,Check that your email isn’t already registered.
+Technical,Product reviews are not loading.,Please reload the product page or contact support if it continues.
+General,How do I contact customer care?,You can reach customer care at support@shopnow.com or call 1800-555-2025.
+General,What are your working hours?,Customer support is available 9 AM – 9 PM (IST) every day.
+General,Do you have physical stores?,We’re an online-only platform with no physical stores yet.
+General,Where are you located?,Our main office is in Mumbai, India.
+General,How can I provide feedback?,You can share feedback via the feedback form on the Help page.
+General,Do you have a loyalty program?,Yes, our loyalty program “ShopPoints” lets you earn points on every purchase.
+General,How can I redeem reward points?,Points can be redeemed at checkout for discounts on future orders.
+General,How do I change language settings?,You can change language preferences in “Settings.”
+General,Is shopping on your site safe?,Yes, we use SSL encryption and secure payment gateways.
+General,Can I get a GST invoice?,Yes, a GST invoice can be downloaded from “My Orders.”

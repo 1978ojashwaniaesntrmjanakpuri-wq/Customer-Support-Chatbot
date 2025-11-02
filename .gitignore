@@ -1,0 +1,25 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+
+# Ignore data and temporary files
+*.csv
+*.xlsx
+*.log
+
+# Ignore Jupyter and Colab temporary files
+.ipynb_checkpoints/
+*.ipynb_convert
+*.ipynb_temp
+*.ipynb_meta
+.DS_Store
+
+# Ignore OS files
+Thumbs.db
+desktop.ini
